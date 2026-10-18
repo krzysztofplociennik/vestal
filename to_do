@@ -2,6 +2,7 @@ VESTAL
 
 
 TODOS
+- check so remote repo is not a non-txt repo
 5. at least a minimal amount of tests would be nice
 7. need tests
 8. when adding/changing a repository there should be an option to create a new remote repository
