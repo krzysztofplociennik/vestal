@@ -7,7 +7,6 @@ import lombok.extern.slf4j.Slf4j;
 
 import java.io.File;
 import java.io.IOException;
-import java.io.UnsupportedEncodingException;
 import java.nio.file.FileVisitResult;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -132,8 +131,8 @@ public class FilesUtils {
     }
 
     public static File getFile(Path path) {
-        boolean b = doesPathExist(path.toString());
-        if (!b) {
+        boolean exists = doesPathExist(path.toString());
+        if (!exists) {
             throw new VestalException("1651_21092026", "The file on the path: [%s] is missing.".formatted(path.toString()));
         }
         return new File(path.toString());
